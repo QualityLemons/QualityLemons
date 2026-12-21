@@ -58,11 +58,3 @@ Explore my repositories at **[github.com/QualityLemons](https://github.com/Quali
 Always happy to chat about **social prescribing tech, Liberating Structures, accessible web design, or lean civic software**.
 
 * **GitHub:** [@QualityLemons](https://github.com/QualityLemons)
-```[cite: 1]
-
-### How to add this to your repository
-1. Go to `[https://github.com/QualityLemons/QualityLemons](https://github.com/QualityLemons/QualityLemons)`.
-2. Open your existing `README.md` (or click **Add file → Create new file** and name it `README.md`).
-3. Paste the Markdown above, swap in direct links to whichever public repositories you want to spotlight most prominently, and click **Commit changes**.
-
-If you have specific repo URLs from your GitHub profile that you'd like me to wire directly into the markdown links, feel free to drop them here and I'll update it for you.
