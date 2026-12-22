@@ -2,7 +2,7 @@
 
 **Social Prescriber, Community Builder & Web Applications Developer** based in the West Midlands, UK.
 
-I bridge the gap between human-centred community work and practical, lean web software. After years leading fundraising, partnerships, and health/wellbeing initiatives—including developing CQC-compliant mental and physical health rehabilitation projects incorporating arts, crafts, and entrepreneurship—I completed my **Level 5 Diploma in Web Applications Engineering** at Dudley College alongside a **Level 4 in Data Analytics for Business**.
+I bridge the gap between human-centred community work and practical, lean web software. After years leading fundraising, partnerships, and health/wellbeing initiatives, including developing CQC-compliant mental and physical health rehabilitation projects incorporating arts, crafts, and entrepreneurship, I completed my **Level 5 Diploma in Web Applications Engineering** at Dudley College alongside a **Level 4 in Data Analytics for Business**. I hold an MA in Creative Industries and Cultural Policy from Birmingham City University and a BSc in Print Communications & Publishing from Southern Oregon University.
 
 My focus is on building **accessible, privacy-first, anti-bloat web tools** that serve real people: learners, community organisers, facilitators, and individuals navigating complex systems. My aim is to support companies and organisations to identify, interrupt and eliminate frictions in the monitoring, evaluation and production of applications for frameworks, call-offs, and funding, and to develop meaningful ways and means to document progress as activities grow and progress so that impact is clear at every stage.  
 
